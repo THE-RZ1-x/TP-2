@@ -1,0 +1,12 @@
+# Compiled outputs
+*.class
+
+# Local build / report source files
+POO_BERKA_TP2-Java.pdf
+Rapport_TP2_POO_RHAZOUANE_SALAH-EDDINE.md
+screenshots/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
